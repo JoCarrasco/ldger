@@ -1,0 +1,11 @@
+[package]
+name = "ldger"
+version = "0.1.0"
+edition = "2024"
+
+[workspace]
+members = ["core", "cli"]
+
+[dependencies]
+cli = { path = "./cli" }
+

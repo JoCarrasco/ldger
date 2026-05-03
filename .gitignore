@@ -1,0 +1,21 @@
+# Rust
+/target
+**/*.rs.bk
+
+# SQLite
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+/data/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
